@@ -1,0 +1,80 @@
+
+#siteContent{
+    display: none;
+    font-size: 20px;
+    margin-top: 50px;
+
+}
+#blocked{
+    display: none;
+    color: red;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.sami_kont1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+}
+.sami_konteineri2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.st{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.box img{
+    width: 150px;
+}
+.box h1{
+    font-size: 15px;
+}
+
+
+.com { background-color: #e74c3c; }
+.tel { background-color: #3498db; }
+.tv { background-color: #2ecc71; }

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TECH STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="st" id="siteContent">
+      <div>
+        <button  onclick="filterBoxes('all')">All</button>
+        <button  onclick="filterBoxes('com')">კომპიუტერი</button>
+        <button  onclick="filterBoxes('tel')">ტელეფონი</button>
+        <button  onclick="filterBoxes('tv')">ტელევიზორი</button>
+      </div>
+
+    <div class="container">
+       <div class="sami_kont1">
+
+         <div class="box com">
+             <h1>კომპიუტერი</h1>
+             <img src="comp.avif">
+         </div>
+
+         <div class="box tel">
+            <h1>ტელეფონი</h1>
+            <img src="tel.png">
+         </div>
+
+        <div class="box tv">
+            <h1>ტელევიზორი</h1>
+            <img src="download-removebg-preview.png">
+        </div>
+       </div>
+
+       <div class="sami_konteineri2">
+          <div class="box com">
+            <h1>კომპიუტერი</h1>
+            <img src="comp.avif">
+        </div>
+        <div class="box tv">
+            <h1>ტელევიზორი</h1>
+            <img src="download-removebg-preview.png">
+        </div>
+
+        <div class="box tel">
+            <h1>ტელეფონი</h1>
+            <img src="tel.png">
+        </div>
+       </div>
+    </div>
+ </div>
+
+
+
+<!-- თუ ასაკი ნაკლებია-->
+ <div id="blocked">
+    <h1>წვდომა აკრძალულია ❌</h1>
+ </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
